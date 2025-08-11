@@ -1,0 +1,9 @@
+/Users/user/Documents/research/Upwork Client/pdf-viewer-app/build/CMakeFiles/PDFViewerMubarok.dir
+/Users/user/Documents/research/Upwork Client/pdf-viewer-app/build/CMakeFiles/edit_cache.dir
+/Users/user/Documents/research/Upwork Client/pdf-viewer-app/build/CMakeFiles/rebuild_cache.dir
+/Users/user/Documents/research/Upwork Client/pdf-viewer-app/build/CMakeFiles/list_install_components.dir
+/Users/user/Documents/research/Upwork Client/pdf-viewer-app/build/CMakeFiles/install.dir
+/Users/user/Documents/research/Upwork Client/pdf-viewer-app/build/CMakeFiles/install/local.dir
+/Users/user/Documents/research/Upwork Client/pdf-viewer-app/build/CMakeFiles/install/strip.dir
+/Users/user/Documents/research/Upwork Client/pdf-viewer-app/build/CMakeFiles/PDFViewerMubarok_autogen_timestamp_deps.dir
+/Users/user/Documents/research/Upwork Client/pdf-viewer-app/build/CMakeFiles/PDFViewerMubarok_autogen.dir
